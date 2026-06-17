@@ -172,21 +172,6 @@ Open [http://localhost:3000](http://localhost:3000).
 | Frontend cannot reach API | Check `REACT_APP_API_BASE_URL`, CORS, and that the API is running. |
 | Database connection failed | Verify `DATABASE_URL`, password, `sslmode=require`, and Supabase project status. |
 | Prisma errors after pulling changes | Run `npx prisma generate` again; then `db push` or `migrate dev`. |
-
----
-
-## Video walkthrough
-
-Older setup steps are also shown in this video (database provider may differ; **this README uses Supabase**):
-
-[![YouTube](https://img.shields.io/badge/Watch_on-YouTube-red?logo=youtube)](https://youtu.be/L6cgb7I-Ap4)
-
----
-
-## Screenshots
-
-![DoctorOnCall overview](https://github.com/Ujjalzaman/Doctor-Appointment/assets/49386888/eeed56ce-3d9a-464d-91e5-588ea81ec5c0)
-
 ---
 
 ## Contributing
@@ -197,20 +182,3 @@ Older setup steps are also shown in this video (database provider may differ; **
 4. Commit and push, then open a **Pull Request** with a clear description.
 
 ---
-
-## Author & contact
-
-**Ujjal Zaman**
-
-- **Website / portfolio:** [ujjalzaman.com](https://ujjalzaman.com/)  
-- **Email:** [ujjalzaman@gmail.com](mailto:ujjalzaman@gmail.com)
-
-Have a product idea, a similar project, or want to collaborate? Reach out via the website or email — I’m happy to hear from you.
-
----
-
-## License & thanks
-
-This repository is shared for learning and portfolio use. If you ship a public product, review dependencies’ licenses and add your own license file if needed.
-
-Thank you for reading — and happy building.
